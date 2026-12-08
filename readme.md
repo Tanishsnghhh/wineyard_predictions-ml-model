@@ -1,4 +1,4 @@
-# Case Study No. 17: Wine Quality Grading for a Nashik Vineyard
+# Case :- Wine Quality Grading for a Nashik Vineyard
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.3%2B-F7931E?logo=scikit-learn&logoColor=white)
